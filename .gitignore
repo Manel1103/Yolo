@@ -1,0 +1,78 @@
+# Visual Studio cache/options
+.vs/
+
+# Build results
+Debug/
+Release/
+x64/
+x86/
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+[Xx]64/
+[Xx]86/
+
+# Visual Studio project files
+*.vcxproj.user
+*.vcxproj.filters
+*.aps
+*.sln.DotSettings
+*.sln.DotSettings.user
+
+# Compiled object files
+*.obj
+*.o
+*.out
+
+# Compiled executable/library files
+*.exe
+*.dll
+*.lib
+*.a
+*.so
+*.dylib
+
+# Intermediate files
+*.pch
+*.ilk
+*.res
+*.recipe
+
+# Precompiled headers
+*.pch
+
+# IDE
+.idea/
+.vscode/
+*.code-workspace
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+.project
+.classpath
+
+# Dependencies (if using vcpkg or similar)
+vcpkg_installed/
+conan/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Large model files (optional - uncomment if you want to track these)
+# *.onnx
+# *.weights
+# *.pb
+
+# Local configuration
+local_config.ini
+config.local.h
